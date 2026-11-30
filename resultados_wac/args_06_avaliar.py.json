@@ -1,0 +1,12 @@
+{
+ "dados": "dados_wac",
+ "saida": "resultados_wac",
+ "n_treino": 3000,
+ "n_val": 1000,
+ "n_teste": 1000,
+ "rmin": 5,
+ "rmax": 40,
+ "nucleos": 4,
+ "teste_rapido": false,
+ "imagem_exemplo": -1
+}

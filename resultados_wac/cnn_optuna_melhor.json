@@ -1,0 +1,11 @@
+{
+ "melhores": {
+  "lr": 0.0003668002374520329,
+  "largura": 2.0,
+  "densa": 256,
+  "dropout": 0.2717338664113388,
+  "aumento": "vertical",
+  "lote": 512
+ },
+ "auc_validacao": 0.9423771500587463
+}

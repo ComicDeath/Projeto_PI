@@ -1,0 +1,19 @@
+{
+ "dados": "dados_wac",
+ "saida": "resultados_wac",
+ "n_treino": 8000,
+ "n_val": 1000,
+ "n_teste": 1000,
+ "rmin": 5,
+ "rmax": 40,
+ "nucleos": 8,
+ "teste_rapido": false,
+ "epocas": 50,
+ "lote": 8,
+ "aumento": "vertical",
+ "sem_aumento": false,
+ "optuna": 25,
+ "n_busca": 2000,
+ "epocas_busca": 10,
+ "n_val_busca": 300
+}

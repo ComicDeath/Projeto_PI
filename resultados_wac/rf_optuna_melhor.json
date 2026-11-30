@@ -1,0 +1,9 @@
+{
+ "melhores": {
+  "max_depth": "nenhuma",
+  "n_estimators": 500,
+  "min_samples_leaf": 4,
+  "max_features": "0.2"
+ },
+ "auc_validacao": 0.8662494905685314
+}

@@ -1,0 +1,10 @@
+{
+ "melhores": {
+  "lr": 0.000535369211871338,
+  "filtros": 32,
+  "dropout": 0.16090400461966758,
+  "lote": 8,
+  "aumento": "nenhum"
+ },
+ "f1_validacao_busca": 0.6894651133659024
+}

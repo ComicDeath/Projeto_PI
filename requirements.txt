@@ -1,0 +1,12 @@
+numpy
+scipy
+scikit-image
+scikit-learn
+pandas
+h5py
+tables
+matplotlib
+joblib
+rasterio
+tensorflow[and-cuda]==2.21.0
+

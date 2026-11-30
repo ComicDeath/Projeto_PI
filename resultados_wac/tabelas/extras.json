@@ -1,0 +1,12 @@
+{
+ "teto_revocacao_candidatos_hough": 0.6336440087846162,
+ "segunda_referencia": "Head + Povilaitis",
+ "fp_que_estao_na_ref2": {
+  "hough": 0.004584819154355578,
+  "rf": 0.00251342396892494,
+  "cnn": 0.001605308219178082,
+  "unet": 0.0008528057308545113
+ },
+ "n_imagens_teste": 1000,
+ "n_crateras_teste_na_faixa": 37338
+}

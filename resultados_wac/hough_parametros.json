@@ -1,0 +1,10 @@
+{
+ "corte_px": 30.0,
+ "sigma_suave": 1.0,
+ "sigma_canny": 1.5,
+ "q_baixo": 0.88,
+ "q_alto": 0.96,
+ "limiar_hough": 0.2,
+ "max_por_imagem": 300,
+ "dist_min": 3
+}

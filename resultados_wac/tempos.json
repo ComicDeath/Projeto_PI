@@ -1,0 +1,110 @@
+{
+ "hough_ajuste/validacao": {
+  "s_total": 253.73828209901694,
+  "n_img": 300,
+  "s_por_img": 0.8457942736633898,
+  "nota": ""
+ },
+ "hough/treino": {
+  "s_total": 18.08197768800892,
+  "n_img": 3000,
+  "s_por_img": 0.006027325896002973,
+  "nota": "32 n\u00facleos"
+ },
+ "hough/validacao": {
+  "s_total": 6.203111986978911,
+  "n_img": 1000,
+  "s_por_img": 0.006203111986978911,
+  "nota": "32 n\u00facleos"
+ },
+ "hough/teste": {
+  "s_total": 6.611010703956708,
+  "n_img": 1000,
+  "s_por_img": 0.0066110107039567085,
+  "nota": "32 n\u00facleos"
+ },
+ "rf_treino/treino": {
+  "s_total": 2593.260149703012,
+  "n_img": 3000,
+  "s_por_img": 0.864420049901004,
+  "nota": ""
+ },
+ "recortes/validacao": {
+  "s_total": 21.08915967703797,
+  "n_img": 1000,
+  "s_por_img": 0.02108915967703797,
+  "nota": ""
+ },
+ "rf/validacao": {
+  "s_total": 93.08457280602306,
+  "n_img": 1000,
+  "s_por_img": 0.09308457280602306,
+  "nota": "atributos + predi\u00e7\u00e3o (sem Hough e recortes)"
+ },
+ "recortes/teste": {
+  "s_total": 21.98516905796714,
+  "n_img": 1000,
+  "s_por_img": 0.02198516905796714,
+  "nota": ""
+ },
+ "rf/teste": {
+  "s_total": 99.02901174302679,
+  "n_img": 1000,
+  "s_por_img": 0.09902901174302678,
+  "nota": "atributos + predi\u00e7\u00e3o (sem Hough e recortes)"
+ },
+ "unet_treino/treino": {
+  "s_total": 326.5577440880006,
+  "n_img": 8000,
+  "s_por_img": 0.04081971801100008,
+  "nota": ""
+ },
+ "unet/validacao": {
+  "s_total": 35.75820260401815,
+  "n_img": 1000,
+  "s_por_img": 0.03575820260401815,
+  "nota": "predi\u00e7\u00e3o + extra\u00e7\u00e3o (8 n\u00facleos na extra\u00e7\u00e3o)"
+ },
+ "cnn_treino/treino": {
+  "s_total": 188.25503788597416,
+  "n_img": 3000,
+  "s_por_img": 0.06275167929532471,
+  "nota": ""
+ },
+ "cnn/validacao": {
+  "s_total": 4.644775448949076,
+  "n_img": 1000,
+  "s_por_img": 0.004644775448949076,
+  "nota": "predi\u00e7\u00e3o (sem Hough e recortes)"
+ },
+ "cnn/teste": {
+  "s_total": 2.9585113909561187,
+  "n_img": 1000,
+  "s_por_img": 0.0029585113909561186,
+  "nota": "predi\u00e7\u00e3o (sem Hough e recortes)"
+ },
+ "unet/teste": {
+  "s_total": 38.40376773499884,
+  "n_img": 1000,
+  "s_por_img": 0.03840376773499884,
+  "nota": "predi\u00e7\u00e3o + extra\u00e7\u00e3o (8 n\u00facleos na extra\u00e7\u00e3o)"
+ },
+ "rf_optuna/validacao": {
+  "s_total": 4372.112740281038,
+  "n_img": 1000,
+  "s_por_img": 4.372112740281038,
+  "nota": ""
+ },
+ "unet_optuna/validacao": {
+  "s_total": 1777.2093034950085,
+  "n_img": 1000,
+  "s_por_img": 1.7772093034950085,
+  "nota": ""
+ },
+ "cnn_optuna/validacao": {
+  "s_total": 3417.753660126007,
+  "n_img": 1000,
+  "s_por_img": 3.417753660126007,
+  "nota": ""
+ }
+}
