@@ -17,8 +17,6 @@ avaliados contra o catálogo de Robbins (2019).
 - **Recortes:** 10 500 recortes de 256 × 256 px. Treino e validação vêm da faixa de −60° a 60° de longitude, e teste, da faixa de 60° a 180°.
 - **Faixa avaliada:** crateras com raio entre 5 e 40 px (cerca de 1 a 30 km de diâmetro).
 
-Para baixar os dados, rode no nó de login (cerca de 5,6 GB):
-
 ```bash
 bash baixar_dados.sh wac
 ```
@@ -42,15 +40,17 @@ crateras/          funções compartilhadas (recortes, Hough, atributos, redes, 
 scripts/
   00_recortar_wac.py   recorta o mosaico e associa as crateras do catálogo
   01_hough.py          método clássico e busca em grade dos parâmetros
-  02_robbins.py        prepara o catálogo de referência
+  02_robbins.py        segunda referência (opcional, não usada nos resultados)
   03_rf.py             Random Forest (com --optuna)
   04_cnn.py            CNN (com --optuna)
   05_unet.py           U-Net (com --optuna)
   06_avaliar.py        métricas finais no teste
 slurm/             jobs do SLURM; ajuste slurm/config.sh antes de submeter
+resultados_wac/    métricas, tentativas do Optuna e parâmetros escolhidos
+baixar_dados.sh    baixa o mosaico WAC e o catálogo de Robbins
 ```
 
-## Como rodar (HPC com SLURM)
+## Como rodar (recomendável com HPC e SLURM)
 
 ```bash
 conda create -n crateras python=3.12 -y && conda activate crateras
@@ -60,9 +60,6 @@ bash baixar_dados.sh wac
 bash slurm/submeter_tudo.sh
 ```
 
-O pipeline completo leva algumas horas: o Optuna do RF é a etapa mais longa (cerca de 2 h em 16 CPUs),
-e a CNN e a U-Net levam cerca de 1 h cada em uma GPU.
-
 ## Equipe
 
 - [**Brenda Laube Abrunhosa**](https://github.com/blabrunhosa)
@@ -71,9 +68,3 @@ e a CNN e a U-Net levam cerca de 1 h cada em uma GPU.
 ## Docente
 
 - **Profº Dr. James Moraes de Almeida**
-
-## Referências
-
-- Robbins, S. J. (2019). A new global database of lunar impact craters >1–2 km. *JGR Planets*, 124, 871–892.
-- Silburt, A. et al. (2019). Lunar crater identification via deep learning. *Icarus*, 317, 27–38.
-- Robinson, M. S. et al. (2010). Lunar Reconnaissance Orbiter Camera (LROC) instrument overview. *Space Science Reviews*, 150, 81–124.
