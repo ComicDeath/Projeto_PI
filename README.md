@@ -1,4 +1,4 @@
-# Detecção de crateras lunares: do processamento clássico às redes neurais
+# Comparação de métodos de processamento de imagem e aprendizado de máquina na detecção de crateras lunares
 
 Comparação de quatro métodos de detecção de crateras em fotografias reais da Lua,
 avaliados contra o catálogo de Robbins (2019).
